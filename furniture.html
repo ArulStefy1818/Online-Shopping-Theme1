@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopMart - Online Shopping</title>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+<body>
+
+<header>
+
+<div class="left">
+
+    <div class="menu-btn">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <a href="index.html" class="logo">
+         <img src="Stackly-logo-Blue.webp" alt="stackly">
+    </a>
+
+</div>
+
+<nav class="navbar">
+
+    <a href="index.html">Home</a>
+    <a href="mobiles.html">Mobiles</a>
+    <a href="fashion.html">Fashion</a>
+    <a href="electronics.html">Electronics</a>
+    <a href="furniture.html">Furniture</a>
+
+    <div class="nav-dropdown">
+
+        <a href="#" class="drop-btn">
+            Pages <i class="fas fa-chevron-down"></i>
+        </a>
+
+        <div class="dropdown-menu">
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Blogs</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+</nav>
+
+<div class="search-box">
+    <input type="text" placeholder="Search for products, brands and more">
+    <button>
+        <i class="fas fa-search"></i>
+    </button>
+</div>
+
+<div class="right">
+
+    <a href="login.html">
+        <i class="fas fa-user"></i>
+        Login
+    </a>
+
+    <a href="cart.html" class="cart-icon">
+        <i class="fas fa-cart-shopping"></i>
+        <span id="cart-count">0</span>
+    </a>
+
+</div>
+
+</header>
+
+<nav class="mobile-menu">
+
+    <div class="mobile-header">
+
+        <h3>Menu</h3>
+
+        <div class="close-btn">
+            <i class="fas fa-times"></i>
+        </div>
+
+    </div>
+
+    <a href="index.html">Home</a>
+    <a href="mobiles.html">Mobiles</a>
+    <a href="fashion.html">Fashion</a>
+    <a href="electronics.html">Electronics</a>
+    <a href="furniture.html">Furniture</a>
+
+    <div class="dropdown">
+
+        <button class="dropdown-btn">
+            Pages <i class="fas fa-chevron-down"></i>
+        </button>
+
+        <div class="dropdown-content">
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Blogs</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+</nav>
+
+<section class="furniture-page-heading">
+
+    <div class="furniture-heading-content" data-aos="fade-up">
+
+        <h1>Modern Furniture Collection</h1>
+
+        <p>
+            Explore stylish, comfortable, and affordable furniture for your home,
+            office, and living spaces with premium quality designs.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="furniture-section">
+
+    <div class="section-title">
+        <h2>Premium Furniture Collection</h2>
+    </div>
+
+    <div class="furniture-container">
+
+        <!-- Product 1 -->
+        <div class="furniture-card"
+     data-aos="zoom-in">
+
+            <span class="tag">Best Seller</span>
+
+            <img src="sofa.webp" alt="Luxury Sofa">
+
+            <h3>Luxury Living Room Sofa</h3>
+
+            <p class="offer">25% OFF</p>
+
+            <div class="price">
+                <span class="new-price">₹24,999</span>
+                <span class="old-price">₹32,999</span>
+            </div>
+
+            <button onclick="addToCart('Luxury Living Room Sofa',24999,'sofa.webp')">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Product 2 -->
+        <div class="furniture-card"
+     data-aos="zoom-in">
+
+            <span class="tag">Trending</span>
+
+            <img src="dining-table.webp" alt="Dining Table">
+
+            <h3>Wooden Dining Table Set</h3>
+
+            <p class="offer">30% OFF</p>
+
+            <div class="price">
+                <span class="new-price">₹18,499</span>
+                <span class="old-price">₹26,499</span>
+            </div>
+
+            <button onclick="addToCart('Wooden Dining Table Set',18499,'dining-table.webp')">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Product 3 -->
+        <div class="furniture-card"
+     data-aos="zoom-in">
+
+            <span class="tag">Popular</span>
+
+            <img src="office-chair.webp" alt="Office Chair">
+
+            <h3>Ergonomic Office Chair</h3>
+
+            <p class="offer">35% OFF</p>
+
+            <div class="price">
+                <span class="new-price">₹6,999</span>
+                <span class="old-price">₹10,999</span>
+            </div>
+
+            <button onclick="addToCart('Ergonomic Office Chair',6999,'office-chair.webp')">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Product 4 -->
+        <div class="furniture-card"
+     data-aos="zoom-in">
+
+            <span class="tag">Hot Deal</span>
+
+            <img src="bed.webp" alt="King Size Bed">
+
+            <h3>Modern King Size Bed</h3>
+
+            <p class="offer">20% OFF</p>
+
+            <div class="price">
+                <span class="new-price">₹29,999</span>
+                <span class="old-price">₹37,999</span>
+            </div>
+
+            <button onclick="addToCart('Modern King Size Bed',29999,'bed.webp')">
+                Add To Cart
+            </button>
+
+        </div>
+        <!-- Product 5 -->
+<div class="furniture-card" data-aos="zoom-in">
+
+    <span class="tag">New Arrival</span>
+
+    <img src="bookshelf.webp" alt="Bookshelf">
+
+    <h3>Modern Wooden Bookshelf</h3>
+
+    <p class="offer">18% OFF</p>
+
+    <div class="price">
+        <span class="new-price">₹8,999</span>
+        <span class="old-price">₹10,999</span>
+    </div>
+
+    <button onclick="addToCart('Modern Wooden Bookshelf',8999,'bookshelf.webp')">
+        Add To Cart
+    </button>
+
+</div>
+
+<!-- Product 6 -->
+<div class="furniture-card" data-aos="zoom-in">
+
+    <span class="tag">Trending</span>
+
+    <img src="coffee-table.webp" alt="Coffee Table">
+
+    <h3>Designer Coffee Table</h3>
+
+    <p class="offer">22% OFF</p>
+
+    <div class="price">
+        <span class="new-price">₹5,499</span>
+        <span class="old-price">₹6,999</span>
+    </div>
+
+    <button onclick="addToCart('Designer Coffee Table',5499,'coffee-table.webp')">
+        Add To Cart
+    </button>
+
+</div>
+
+<!-- Product 7 -->
+<div class="furniture-card" data-aos="zoom-in">
+
+    <span class="tag">Best Seller</span>
+
+    <img src="wardrobe.webp" alt="Wardrobe">
+
+    <h3>3 Door Wooden Wardrobe</h3>
+
+    <p class="offer">28% OFF</p>
+
+    <div class="price">
+        <span class="new-price">₹19,999</span>
+        <span class="old-price">₹27,999</span>
+    </div>
+
+    <button onclick="addToCart('3 Door Wooden Wardrobe',19999,'wardrobe.webp')">
+        Add To Cart
+    </button>
+
+</div>
+
+<!-- Product 8 -->
+<div class="furniture-card" data-aos="zoom-in">
+
+    <span class="tag">Hot Deal</span>
+
+    <img src="tv-unit.webp" alt="TV Unit">
+
+    <h3>Premium TV Entertainment Unit</h3>
+
+    <p class="offer">35% OFF</p>
+
+    <div class="price">
+        <span class="new-price">₹11,999</span>
+        <span class="old-price">₹18,499</span>
+    </div>
+
+    <button onclick="addToCart('Premium TV Entertainment Unit',11999,'tv-unit.webp')">
+        Add To Cart
+    </button>
+
+</div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo & About -->
+        <div class="footer-col">
+
+            <a href="index.html" class="footer-logo">
+                <img src="Stackly-logo-Blue.webp" alt="ShopMart Logo">
+            </a>
+
+            <p>
+                ShopMart is your trusted online shopping destination for
+                fashion, electronics, mobiles, furniture and lifestyle
+                products at unbeatable prices.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="404.html"><i class="fab fa-instagram"></i></a>
+
+                <a href="404.html"><i class="fab fa-x-twitter"></i></a>
+
+                <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+
+                <a href="404.html"><i class="fab fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="mobiles.html">Mobiles</a></li>
+
+                <li><a href="fashion.html">Fashion</a></li>
+
+                <li><a href="electronics.html">Electronics</a></li>
+
+                <li><a href="furniture.html">Furniture</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-col">
+
+            <h3>Customer Support</h3>
+
+            <ul>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li><a href="contact.html">Contact Us</a></li>
+
+                <li><a href="404.html">Shipping Policy</a></li>
+
+                <li><a href="404.html">Return Policy</a></li>
+
+                <li><a href="404.html">Privacy Policy</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col">
+
+            <h3>Newsletter</h3>
+
+            <p>
+                Subscribe to receive updates, offers and latest products.
+            </p>
+
+            <form class="newsletter">
+
+                <input type="email" placeholder="Enter Email">
+
+                <button type="submit">
+                    Subscribe
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Stackly shopping. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="index.js"></script>
+
+</body>
+</html>

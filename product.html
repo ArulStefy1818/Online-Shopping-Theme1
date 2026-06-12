@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="admin.html">
+                <i class="fas fa-gauge"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="product.html">
+                <i class="fas fa-box"></i>
+                Products
+            </a>
+        </li>
+
+        <li>
+            <a href="orders.html">
+                <i class="fas fa-cart-shopping"></i>
+                Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="customer.html">
+                <i class="fas fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="categories.html">
+                <i class="fas fa-tags"></i>
+                Categories
+            </a>
+        </li>
+
+        <li>
+            <a href="sales.html">
+                <i class="fas fa-chart-line"></i>
+                Sales
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fas fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fas fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- PRODUCTS MANAGEMENT -->
+
+<section class="products-panel">
+
+    <div class="products-header">
+
+        <h3>Product Management</h3>
+
+        <a href="404.html" class="add-product-btn">
+            <i class="fas fa-plus"></i>
+            Add Product
+        </a>
+
+    </div>
+
+    <div class="product-cards-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <div class="product-item-card">
+
+            <img src="iphone.webp" alt="iPhone 15">
+
+            <div class="product-item-content">
+
+                <h4>Apple iPhone 15</h4>
+
+                <p class="product-category-tag">
+                    Mobile
+                </p>
+
+                <div class="product-details-row">
+
+                    <span>₹79,999</span>
+
+                    <span class="stock-status in-stock">
+                        In Stock
+                    </span>
+
+                </div>
+
+                <div class="product-action-buttons">
+                    <a href="javascript:void(0)" onclick="editProduct(this)">
+                        <i class="fas fa-pen"></i>
+                    </a>
+                    
+                    <a href="javascript:void(0)" onclick="deleteProduct(this)">
+                        <i class="fas fa-trash"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 2 -->
+
+        <div class="product-item-card">
+
+            <img src="samsung-gallaxy.webp" alt="Samsung S24">
+
+            <div class="product-item-content">
+
+                <h4>Samsung Galaxy S24</h4>
+
+                <p class="product-category-tag">
+                    Mobile
+                </p>
+
+                <div class="product-details-row">
+
+                    <span>₹74,999</span>
+
+                    <span class="stock-status in-stock">
+                        In Stock
+                    </span>
+
+                </div>
+
+                <div class="product-action-buttons">
+                    <a href="javascript:void(0)" onclick="editProduct(this)">
+                        <i class="fas fa-pen"></i>
+                    </a>
+                    
+                    <a href="javascript:void(0)" onclick="deleteProduct(this)">
+                        <i class="fas fa-trash"></i>
+                    </a>
+                </div>
+
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 3 -->
+
+        <div class="product-item-card">
+
+            <img src="sonny.webp" alt="Sony TV">
+
+            <div class="product-item-content">
+
+                <h4>Sony Bravia 55"</h4>
+
+                <p class="product-category-tag">
+                    Electronics
+                </p>
+
+                <div class="product-details-row">
+
+                    <span>₹59,999</span>
+
+                    <span class="stock-status low-stock">
+                        Low Stock
+                    </span>
+
+                </div>
+
+                <div class="product-action-buttons">
+                    <a href="javascript:void(0)" onclick="editProduct(this)">
+                        <i class="fas fa-pen"></i>
+                    </a>
+                    
+                    <a href="javascript:void(0)" onclick="deleteProduct(this)">
+                        <i class="fas fa-trash"></i>
+                    </a>
+                </div>
+
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 4 -->
+
+        <div class="product-item-card">
+
+            <img src="nike-max.webp" alt="Nike Shoes">
+
+            <div class="product-item-content">
+
+                <h4>Nike Air Max</h4>
+
+                <p class="product-category-tag">
+                    Fashion
+                </p>
+
+                <div class="product-details-row">
+
+                    <span>₹6,499</span>
+
+                    <span class="stock-status in-stock">
+                        In Stock
+                    </span>
+
+                </div>
+
+                <div class="product-action-buttons">
+                    <a href="javascript:void(0)" onclick="editProduct(this)">
+                        <i class="fas fa-pen"></i>
+                    </a>
+                    
+                    <a href="javascript:void(0)" onclick="deleteProduct(this)">
+                        <i class="fas fa-trash"></i>
+                    </a>
+                </div>
+
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 5 -->
+
+        <div class="product-item-card">
+
+            <img src="sofa.webp" alt="Luxury Sofa">
+
+            <div class="product-item-content">
+
+                <h4>Luxury Sofa Set</h4>
+
+                <p class="product-category-tag">
+                    Furniture
+                </p>
+
+                <div class="product-details-row">
+
+                    <span>₹34,999</span>
+
+                    <span class="stock-status in-stock">
+                        In Stock
+                    </span>
+
+                </div>
+
+                <div class="product-action-buttons">
+                    <a href="javascript:void(0)" onclick="editProduct(this)">
+                        <i class="fas fa-pen"></i>
+                    </a>
+                    
+                    <a href="javascript:void(0)" onclick="deleteProduct(this)">
+                        <i class="fas fa-trash"></i>
+                    </a>
+                </div>
+
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCT 6 -->
+
+        <div class="product-item-card">
+
+            <img src="dell-laptop.webp" alt="Laptop">
+
+            <div class="product-item-content">
+
+                <h4>Dell Inspiron 15</h4>
+
+                <p class="product-category-tag">
+                    Electronics
+                </p>
+
+                <div class="product-details-row">
+
+                    <span>₹52,999</span>
+
+                    <span class="stock-status out-stock">
+                        Out Of Stock
+                    </span>
+
+                </div>
+
+                <div class="product-action-buttons">
+                    <a href="javascript:void(0)" onclick="editProduct(this)">
+                        <i class="fas fa-pen"></i>
+                    </a>
+                    
+                    <a href="javascript:void(0)" onclick="deleteProduct(this)">
+                        <i class="fas fa-trash"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

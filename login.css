@@ -1,0 +1,460 @@
+/* =========================
+GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#0b0b0b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    overflow-x:hidden;
+}
+
+/* =========================
+WRAPPER
+========================= */
+
+.auth-wrapper{
+    width:100%;
+    max-width:1200px;
+    min-height:700px;
+    display:flex;
+    border-radius:25px;
+    overflow:hidden;
+    background:#111;
+    box-shadow:0 20px 50px rgba(0,0,0,.5);
+}
+
+/* =========================
+LEFT SIDE
+========================= */
+
+.auth-left{
+    width:50%;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+    text-align:center;
+
+    background:linear-gradient(
+        rgba(0,0,0,.6),
+        rgba(0,0,0,.7)
+    ),
+    url("login-banner.webp");
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* Logo */
+
+/* LOGO BOX */
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    text-decoration: none;
+}
+
+/* LOGO IMAGE */
+
+.logo img{
+    width: 180px;
+    max-width: 100%;
+    transition: all 0.4s ease;
+
+    /* Gold Color Filter */
+    filter:
+    brightness(0)
+    saturate(100%)
+    invert(75%)
+    sepia(27%)
+    saturate(539%)
+    hue-rotate(356deg)
+    brightness(95%)
+    contrast(89%);
+
+    animation: logoFloat 3s ease-in-out infinite;
+}
+
+/* HOVER EFFECT */
+
+.logo:hover img{
+    transform: scale(1.08) rotate(-2deg);
+
+    filter:
+    brightness(0)
+    saturate(100%)
+    invert(100%)
+    sepia(0%)
+    saturate(0%)
+    hue-rotate(0deg)
+    brightness(120%)
+    contrast(100%);
+
+    drop-shadow: 0 0 15px rgba(200,169,107,0.7);
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes logoFloat{
+
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-8px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+
+}
+
+/* Image */
+
+.auth-image{
+    width:75%;
+    max-width:400px;
+    animation:floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* Content */
+
+.left-content{
+    margin-top:25px;
+}
+
+.left-content h1{
+    color:#fff;
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.left-content p{
+    color:#ddd;
+    line-height:1.8;
+    max-width:450px;
+    margin:auto;
+}
+
+/* Home Button */
+
+.back-home{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#c8a96b;
+    color:#000;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.4s;
+}
+
+.back-home:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(200,169,107,.4);
+}
+
+/* =========================
+RIGHT SIDE
+========================= */
+
+.auth-right{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+    background:#111;
+}
+
+/* =========================
+FORM BOX
+========================= */
+
+.form-box{
+    width:100%;
+    max-width:450px;
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.form-box h2{
+    color:#fff;
+    font-size:35px;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+/* =========================
+INPUT GROUP
+========================= */
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group label{
+    display:block;
+    color:#ddd;
+    margin-bottom:8px;
+    font-size:14px;
+}
+
+.input-group input,
+.input-group select{
+    width:100%;
+    height:55px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:#1d1d1d;
+    color:#fff;
+    padding:0 15px;
+    transition:.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus{
+    border:1px solid #c8a96b;
+    box-shadow:0 0 15px rgba(200,169,107,.3);
+}
+
+/* =========================
+PASSWORD BOX
+========================= */
+
+.password-box{
+    position:relative;
+}
+
+.password-box input{
+    padding-right:50px;
+}
+
+.toggle-password{
+    position:absolute;
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#c8a96b;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.toggle-password:hover{
+    color:#fff;
+}
+
+/* =========================
+REMEMBER & FORGOT
+========================= */
+
+.extra-links{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.extra-links label{
+    color:#ddd;
+    font-size:14px;
+}
+
+.extra-links a{
+    color:#c8a96b;
+    text-decoration:none;
+}
+
+.extra-links a:hover{
+    text-decoration:underline;
+}
+
+/* =========================
+BUTTON
+========================= */
+
+.btn{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:50px;
+    background:#c8a96b;
+    color:#000;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 25px rgba(200,169,107,.35);
+}
+
+/* =========================
+SWITCH TEXT
+========================= */
+
+.switch-text{
+    margin-top:20px;
+    text-align:center;
+    color:#ddd;
+}
+
+.switch-text a{
+    color:#c8a96b;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.switch-text a:hover{
+    text-decoration:underline;
+}
+
+/* =========================
+TABLET
+========================= */
+
+@media(max-width:992px){
+
+    .auth-wrapper{
+        flex-direction:column;
+    }
+
+    .auth-left,
+    .auth-right{
+        width:100%;
+    }
+
+    .auth-left{
+        min-height:350px;
+    }
+
+    .auth-image{
+        width:280px;
+    }
+
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .auth-wrapper{
+        border-radius:20px;
+    }
+
+    .auth-left{
+        padding:30px 20px;
+        min-height:320px;
+    }
+
+    .logo{
+        position:static;
+        margin-bottom:20px;
+    }
+
+    .logo img{
+        width:140px;
+    }
+
+    .left-content h1{
+        font-size:32px;
+    }
+
+    .left-content p{
+        font-size:14px;
+    }
+
+    .auth-right{
+        padding:30px 20px;
+    }
+
+    .form-box h2{
+        font-size:28px;
+    }
+
+    .extra-links{
+        flex-direction:column;
+        gap:10px;
+        align-items:flex-start;
+    }
+
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media(max-width:480px){
+
+    .auth-image{
+        width:220px;
+    }
+
+    .left-content h1{
+        font-size:26px;
+    }
+
+    .form-box h2{
+        font-size:24px;
+    }
+
+    .input-group input,
+    .input-group select{
+        height:50px;
+        font-size:14px;
+    }
+
+    .btn{
+        height:50px;
+        font-size:15px;
+    }
+
+}

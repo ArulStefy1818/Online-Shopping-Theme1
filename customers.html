@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="customers.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="customers.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="customers.html">
+                <i class="fas fa-house"></i>
+                My Home
+            </a>
+        </li>
+
+        <li>
+            <a href="shop.html">
+                <i class="fas fa-store"></i>
+                Shop Products
+            </a>
+        </li>
+
+        <li>
+            <a href="myorders.html">
+                <i class="fas fa-bag-shopping"></i>
+                My Orders
+            </a>
+        </li>
+
+
+        <li>
+            <a href="mycart.html">
+                <i class="fas fa-cart-shopping"></i>
+                My Cart
+            </a>
+        </li>
+
+        <li>
+            <a href="support.html">
+                <i class="fas fa-headset"></i>
+                Support
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                My Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <h2>Welcome Back 👋</h2>
+
+        <div class="admin-profile">
+            <i class="fas fa-user-circle"></i>
+            <span id="customerEmail">customer@gmail.com</span>
+        </div>
+
+    </div>
+
+    <!-- CUSTOMER CONTENT -->
+    <section class="customer-home">
+
+        <div class="welcome-card">
+            <h3>Discover Latest Deals</h3>
+            <p>Shop trending products and manage your orders easily.</p>
+        </div>
+
+        <div class="customer-stats">
+
+            <div class="card">
+                <i class="fas fa-box"></i>
+                <h4>Total Orders</h4>
+                <p>12</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-heart"></i>
+                <h4>Wishlist Items</h4>
+                <p>5</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-truck"></i>
+                <h4>Delivered</h4>
+                <p>8</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- QUICK ACTIONS -->
+<section class="quick-actions">
+
+    <h3>Quick Actions</h3>
+
+    <div class="action-grid">
+
+        <a href="shop.html" class="action-card">
+            <i class="fas fa-store"></i>
+            <span>Start Shopping</span>
+        </a>
+
+        <a href="myorders.html" class="action-card">
+            <i class="fas fa-bag-shopping"></i>
+            <span>Track Orders</span>
+        </a>
+
+        <a href="mycart.html" class="action-card">
+            <i class="fas fa-cart-shopping"></i>
+            <span>View Cart</span>
+        </a>
+
+        <a href="support.html" class="action-card">
+            <i class="fas fa-headset"></i>
+            <span>Get Help</span>
+        </a>
+
+    </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="featured-products">
+
+    <h3>Featured Products</h3>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="watch.webp" alt="">
+            <h4>Smart Watch</h4>
+            <p>₹2,499</p>
+            <a href="404.html"><button>Buy Now</button></a>
+        </div>
+
+        <div class="product-card">
+            <img src="earbuds.webp" alt="">
+            <h4>Wireless Earbuds</h4>
+            <p>₹1,999</p>
+            <a href="404.html"><button>Buy Now</button></a>
+        </div>
+
+        <div class="product-card">
+            <img src="gaming-mouse.webp" alt="">
+            <h4>Gaming Mouse</h4>
+            <p>₹999</p>
+            <a href="404.html"><button>Buy Now</button></a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RECENT ORDERS -->
+<section class="recent-orders">
+
+    <h3>Recent Orders</h3>
+
+    <div class="table-wrapper">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Product</th>
+                    <th>Status</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>#101</td>
+                    <td>Smart Watch</td>
+                    <td><span class="status delivered">Delivered</span></td>
+                    <td>₹2,499</td>
+                </tr>
+
+                <tr>
+                    <td>#102</td>
+                    <td>Earbuds</td>
+                    <td><span class="status pending">Pending</span></td>
+                    <td>₹1,999</td>
+                </tr>
+
+                <tr>
+                    <td>#103</td>
+                    <td>Mouse</td>
+                    <td><span class="status shipped">Shipped</span></td>
+                    <td>₹999</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+
+<!-- NOTIFICATIONS -->
+<section class="notifications">
+
+    <h3>Notifications</h3>
+
+    <div class="notify-list">
+
+        <div class="notify">
+            <i class="fas fa-truck"></i>
+            <p>Your order #101 has been delivered</p>
+        </div>
+
+        <div class="notify">
+            <i class="fas fa-tag"></i>
+            <p>New discount on electronics</p>
+        </div>
+
+        <div class="notify">
+            <i class="fas fa-heart"></i>
+            <p>Wishlist item price dropped</p>
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="customers.js"></script>
+
+</body>
+</html>

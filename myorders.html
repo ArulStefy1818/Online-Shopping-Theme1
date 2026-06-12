@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="customers.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="customers.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="customers.html">
+                <i class="fas fa-house"></i>
+                My Home
+            </a>
+        </li>
+
+        <li>
+            <a href="shop.html">
+                <i class="fas fa-store"></i>
+                Shop Products
+            </a>
+        </li>
+
+        <li>
+            <a href="myorders.html">
+                <i class="fas fa-bag-shopping"></i>
+                My Orders
+            </a>
+        </li>
+
+
+        <li>
+            <a href="mycart.html">
+                <i class="fas fa-cart-shopping"></i>
+                My Cart
+            </a>
+        </li>
+
+        <li>
+            <a href="support.html">
+                <i class="fas fa-headset"></i>
+                Support
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                My Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <h2>Welcome Back 👋</h2>
+
+        <div class="admin-profile">
+            <i class="fas fa-user-circle"></i>
+            <span id="customerEmail">customer@gmail.com</span>
+        </div>
+
+    </div>
+
+    <!-- MY ORDERS SECTION -->
+<section class="orders-section">
+
+    <!-- HEADER -->
+    <div class="orders-header">
+
+        <h3>My Orders</h3>
+
+    </div>
+
+    <!-- ORDERS TABLE -->
+    <div class="orders-table-wrapper">
+
+        <table class="orders-table">
+
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Product</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>#ORD101</td>
+                    <td>Smart Watch</td>
+                    <td>12 Jun 2026</td>
+                    <td>₹2,499</td>
+                    <td><span class="status delivered">Delivered</span></td>
+                    <td><a href="404.html"><button class="track-btn">Track</button></a></td>
+                </tr>
+
+                <tr>
+                    <td>#ORD102</td>
+                    <td>Wireless Earbuds</td>
+                    <td>10 Jun 2026</td>
+                    <td>₹1,999</td>
+                    <td><span class="status shipped">Shipped</span></td>
+                    <td><a href="404.html"><button class="track-btn">Track</button></a></td>
+                </tr>
+
+                <tr>
+                    <td>#ORD103</td>
+                    <td>Gaming Mouse</td>
+                    <td>08 Jun 2026</td>
+                    <td>₹999</td>
+                    <td><span class="status processing">Processing</span></td>
+                    <td><a href="404.html"><button class="track-btn">Track</button></a></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="customers.js"></script>
+
+</body>
+</html>

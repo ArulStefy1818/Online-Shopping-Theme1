@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="admin.html">
+                <i class="fas fa-gauge"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="product.html">
+                <i class="fas fa-box"></i>
+                Products
+            </a>
+        </li>
+
+        <li>
+            <a href="orders.html">
+                <i class="fas fa-cart-shopping"></i>
+                Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="customer.html">
+                <i class="fas fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="categories.html">
+                <i class="fas fa-tags"></i>
+                Categories
+            </a>
+        </li>
+
+        <li>
+            <a href="sales.html">
+                <i class="fas fa-chart-line"></i>
+                Sales
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fas fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fas fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+    <!-- CUSTOMER MANAGEMENT SECTION -->
+
+<section class="customer-panel">
+
+    <!-- HEADER -->
+
+    <div class="customer-header">
+
+        <h3>Customer Management</h3>
+
+        <div class="customer-actions">
+
+
+            <a href="404.html" class="add-customer-btn">
+                <i class="fas fa-user-plus"></i>
+                Add Customer
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- CUSTOMER TABLE -->
+
+    <div class="customer-table-wrapper">
+
+        <table class="customer-table">
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Customer Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>City</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>#C101</td>
+                    <td>Arun Kumar</td>
+                    <td>arun@gmail.com</td>
+                    <td>9876543210</td>
+                    <td>Chennai</td>
+                    <td><span class="status-badge active">Active</span></td>
+                    <td>
+                        <button class="action-view">
+                            <i class="fas fa-eye"></i>
+                        </button>
+
+                        <button class="action-delete">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>#C102</td>
+                    <td>Priya Sharma</td>
+                    <td>priya@gmail.com</td>
+                    <td>9123456780</td>
+                    <td>Delhi</td>
+                    <td><span class="status-badge inactive">Inactive</span></td>
+                    <td>
+                        <button class="action-view">
+                            <i class="fas fa-eye"></i>
+                        </button>
+
+                        <button class="action-delete">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>#C103</td>
+                    <td>Rahul Das</td>
+                    <td>rahul@gmail.com</td>
+                    <td>9988776655</td>
+                    <td>Mumbai</td>
+                    <td><span class="status-badge active">Active</span></td>
+                    <td>
+                        <button class="action-view">
+                            <i class="fas fa-eye"></i>
+                        </button>
+
+                        <button class="action-delete">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

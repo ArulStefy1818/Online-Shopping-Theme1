@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopMart - Online Shopping</title>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+<body>
+
+<header>
+
+<div class="left">
+
+    <div class="menu-btn">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <a href="index.html" class="logo">
+         <img src="Stackly-logo-Blue.webp" alt="stackly">
+    </a>
+
+</div>
+
+<nav class="navbar">
+
+    <a href="index.html">Home</a>
+    <a href="mobiles.html">Mobiles</a>
+    <a href="fashion.html">Fashion</a>
+    <a href="electronics.html">Electronics</a>
+    <a href="furniture.html">Furniture</a>
+
+    <div class="nav-dropdown">
+
+        <a href="#" class="drop-btn">
+            Pages <i class="fas fa-chevron-down"></i>
+        </a>
+
+        <div class="dropdown-menu">
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Blogs</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+</nav>
+
+<div class="search-box">
+    <input type="text" placeholder="Search for products, brands and more">
+    <button>
+        <i class="fas fa-search"></i>
+    </button>
+</div>
+
+<div class="right">
+
+    <a href="login.html">
+        <i class="fas fa-user"></i>
+        Login
+    </a>
+
+    <a href="cart.html" class="cart-icon">
+        <i class="fas fa-cart-shopping"></i>
+        <span id="cart-count">0</span>
+    </a>
+
+</div>
+
+</header>
+
+<nav class="mobile-menu">
+
+    <div class="mobile-header">
+
+        <h3>Menu</h3>
+
+        <div class="close-btn">
+            <i class="fas fa-times"></i>
+        </div>
+
+    </div>
+
+    <a href="index.html">Home</a>
+    <a href="mobiles.html">Mobiles</a>
+    <a href="fashion.html">Fashion</a>
+    <a href="electronics.html">Electronics</a>
+    <a href="furniture.html">Furniture</a>
+
+    <div class="dropdown">
+
+        <button class="dropdown-btn">
+            Pages <i class="fas fa-chevron-down"></i>
+        </button>
+
+        <div class="dropdown-content">
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Blogs</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- CONTACT PAGE HEADING -->
+
+<section class="contact-page-heading">
+
+    <div class="contact-heading-overlay"></div>
+
+    <div class="contact-heading-content" data-aos="fade-up">
+
+        <span>Get In Touch With Us</span>
+
+        <h1>Contact Us</h1>
+
+        <p>
+            We'd love to hear from you. Whether you have questions about
+            products, orders, shipping, returns, or partnerships, our team
+            is ready to assist you with quick and friendly support.
+        </p>
+
+        <div class="contact-info-short">
+
+            <div>
+                <i class="fas fa-phone"></i>
+                <span>+91 98765 43210</span>
+            </div>
+
+            <div>
+                <i class="fas fa-envelope"></i>
+                <span>stackly@shopmart.com</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact-section">
+
+    <div class="contact-container">
+
+        <div class="contact-info" data-aos="fade-right">
+
+            <h2>Contact Information</h2>
+
+            <p>
+                Have questions about products, orders, shipping, or returns?
+                Our support team is available to assist you.
+            </p>
+
+            <div class="info-box">
+                <i class="fas fa-location-dot"></i>
+                <div>
+                    <h4>Office Address</h4>
+                    <span>123 Business Street, Chennai, Tamil Nadu, India</span>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h4>Call Us</h4>
+                    <span>+91 98765 43210</span>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h4>Email Us</h4>
+                    <span>stackly@shopmart.com</span>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <h4>Working Hours</h4>
+                    <span>Mon - Sat : 9:00 AM - 8:00 PM</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="contact-form-box" data-aos="fade-left">
+
+            <h2>Send Message</h2>
+
+            <form class="contact-form" id="contactForm">
+
+    <div class="form-group">
+        <input type="text" id="name" placeholder="Your Name">
+    </div>
+
+    <div class="form-group">
+        <input type="email" id="email" placeholder="Your Email">
+    </div>
+
+    <div class="form-group">
+        <input type="text" id="subject" placeholder="Subject">
+    </div>
+
+    <div class="form-group">
+        <textarea id="message" rows="6" placeholder="Your Message"></textarea>
+    </div>
+
+    <button type="submit">
+        Send Message
+    </button>
+
+</form>
+<p id="formMessage"></p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GOOGLE MAP -->
+
+<section class="map-section" data-aos="fade-up">
+
+    <div class="map-heading">
+
+        <h2>Find Us On Map</h2>
+
+        <p>
+            Visit our office or reach us through the contact information provided.
+        </p>
+
+    </div>
+
+    <div class="map-container">
+
+        <iframe
+            src="https://www.google.com/maps?q=Chennai&output=embed"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- FAQ SECTION -->
+
+<section class="faq-section">
+
+    <div class="section-heading" data-aos="fade-up">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <p>
+            Find quick answers to common customer questions.
+        </p>
+
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item" data-aos="fade-up">
+            <h3>How long does delivery take?</h3>
+            <p>
+                Orders are usually delivered within 3-7 business days.
+            </p>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+            <h3>Do you offer returns?</h3>
+            <p>
+                Yes, we offer a hassle-free return policy within 7 days.
+            </p>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+            <h3>Are payments secure?</h3>
+            <p>
+                Absolutely. All transactions are protected with secure payment gateways.
+            </p>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+            <h3>How can I track my order?</h3>
+            <p>
+                You can track orders from your account dashboard after purchase.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT CTA -->
+
+<section class="contact-cta" data-aos="zoom-in">
+
+    <div class="cta-content">
+
+        <h2>Need Help With Your Shopping?</h2>
+
+        <p>
+            Our customer support team is always ready to help you find the right products and resolve your queries.
+        </p>
+
+        <a href="404.html" class="cta-btn">
+            Contact Support
+        </a>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo & About -->
+        <div class="footer-col">
+
+            <a href="index.html" class="footer-logo">
+                <img src="Stackly-logo-Blue.webp" alt="ShopMart Logo">
+            </a>
+
+            <p>
+                ShopMart is your trusted online shopping destination for
+                fashion, electronics, mobiles, furniture and lifestyle
+                products at unbeatable prices.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="404.html"><i class="fab fa-instagram"></i></a>
+
+                <a href="404.html"><i class="fab fa-x-twitter"></i></a>
+
+                <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+
+                <a href="404.html"><i class="fab fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="mobiles.html">Mobiles</a></li>
+
+                <li><a href="fashion.html">Fashion</a></li>
+
+                <li><a href="electronics.html">Electronics</a></li>
+
+                <li><a href="furniture.html">Furniture</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-col">
+
+            <h3>Customer Support</h3>
+
+            <ul>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li><a href="contact.html">Contact Us</a></li>
+
+                <li><a href="404.html">Shipping Policy</a></li>
+
+                <li><a href="404.html">Return Policy</a></li>
+
+                <li><a href="404.html">Privacy Policy</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col">
+
+            <h3>Newsletter</h3>
+
+            <p>
+                Subscribe to receive updates, offers and latest products.
+            </p>
+
+            <form class="newsletter">
+
+                <input type="email" placeholder="Enter Email">
+
+                <button type="submit">
+                    Subscribe
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Stackly shopping. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="index.js"></script>
+<script src="contact.js"></script>
+
+</body>
+</html>

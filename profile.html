@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="customers.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="customers.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="customers.html">
+                <i class="fas fa-house"></i>
+                My Home
+            </a>
+        </li>
+
+        <li>
+            <a href="shop.html">
+                <i class="fas fa-store"></i>
+                Shop Products
+            </a>
+        </li>
+
+        <li>
+            <a href="myorders.html">
+                <i class="fas fa-bag-shopping"></i>
+                My Orders
+            </a>
+        </li>
+
+
+        <li>
+            <a href="mycart.html">
+                <i class="fas fa-cart-shopping"></i>
+                My Cart
+            </a>
+        </li>
+
+        <li>
+            <a href="support.html">
+                <i class="fas fa-headset"></i>
+                Support
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                My Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <h2>Welcome Back 👋</h2>
+
+        <div class="admin-profile">
+            <i class="fas fa-user-circle"></i>
+            <span id="customerEmail">customer@gmail.com</span>
+        </div>
+
+    </div>
+
+    <!-- PROFILE SECTION -->
+<section class="profile-section">
+
+    <div class="profile-header">
+        <h3>My Profile</h3>
+        <p>Manage your personal information</p>
+    </div>
+
+    <div class="profile-container">
+
+        <!-- LEFT PROFILE CARD -->
+        <div class="profile-card">
+
+            <div class="profile-avatar">
+                <i class="fas fa-user-circle"></i>
+            </div>
+
+            <h4 id="profileName">John Doe</h4>
+            <p id="profileEmail">customer@gmail.com</p>
+
+            <button class="edit-btn">Edit Profile</button>
+
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="profile-form-box">
+
+            <h4>Update Information</h4>
+
+            <form>
+
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name">
+                </div>
+
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+
+                <div class="input-group">
+                    <label>Phone</label>
+                    <input type="text" placeholder="Enter phone number">
+                </div>
+
+                <div class="input-group">
+                    <label>Address</label>
+                    <textarea placeholder="Enter your address"></textarea>
+                </div>
+
+                <button type="submit" class="save-btn">Save Changes</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="customers.js"></script>
+
+</body>
+</html>

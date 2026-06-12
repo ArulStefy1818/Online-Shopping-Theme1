@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="admin.html">
+                <i class="fas fa-gauge"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="product.html">
+                <i class="fas fa-box"></i>
+                Products
+            </a>
+        </li>
+
+        <li>
+            <a href="orders.html">
+                <i class="fas fa-cart-shopping"></i>
+                Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="customer.html">
+                <i class="fas fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="categories.html">
+                <i class="fas fa-tags"></i>
+                Categories
+            </a>
+        </li>
+
+        <li>
+            <a href="sales.html">
+                <i class="fas fa-chart-line"></i>
+                Sales
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fas fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fas fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- SALES MANAGEMENT SECTION -->
+
+<section class="sales-panel">
+
+    <!-- HEADER -->
+
+    <div class="sales-header">
+
+        <h3>Sales Overview</h3>
+
+        <div class="sales-actions">
+
+            <a href="404.html" class="download-report-btn">
+                <i class="fas fa-download"></i>
+                Download Report
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- SALES CARDS -->
+
+    <div class="sales-cards">
+
+        <div class="sales-card">
+            <i class="fas fa-dollar-sign"></i>
+            <h4>Total Revenue</h4>
+            <p>₹12,45,000</p>
+        </div>
+
+        <div class="sales-card">
+            <i class="fas fa-shopping-cart"></i>
+            <h4>Total Orders</h4>
+            <p>3,240</p>
+        </div>
+
+        <div class="sales-card">
+            <i class="fas fa-users"></i>
+            <h4>New Customers</h4>
+            <p>1,120</p>
+        </div>
+
+        <div class="sales-card">
+            <i class="fas fa-trending-up"></i>
+            <h4>Growth Rate</h4>
+            <p>+18.5%</p>
+        </div>
+
+    </div>
+
+    <!-- SALES TABLE -->
+
+    <div class="sales-table-wrapper">
+
+        <table class="sales-table">
+
+            <thead>
+
+                <tr>
+                    <th>Order ID</th>
+                    <th>Product</th>
+                    <th>Customer</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>#S101</td>
+                    <td>iPhone 15</td>
+                    <td>Arun Kumar</td>
+                    <td>12 Jun 2026</td>
+                    <td>₹79,999</td>
+                    <td><span class="status success">Completed</span></td>
+                </tr>
+
+                <tr>
+                    <td>#S102</td>
+                    <td>Samsung S24</td>
+                    <td>Priya Sharma</td>
+                    <td>11 Jun 2026</td>
+                    <td>₹74,999</td>
+                    <td><span class="status pending">Pending</span></td>
+                </tr>
+
+                <tr>
+                    <td>#S103</td>
+                    <td>Nike Shoes</td>
+                    <td>Rahul Das</td>
+                    <td>10 Jun 2026</td>
+                    <td>₹6,499</td>
+                    <td><span class="status success">Completed</span></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

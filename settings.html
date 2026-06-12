@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="admin.html">
+                <i class="fas fa-gauge"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="product.html">
+                <i class="fas fa-box"></i>
+                Products
+            </a>
+        </li>
+
+        <li>
+            <a href="orders.html">
+                <i class="fas fa-cart-shopping"></i>
+                Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="customer.html">
+                <i class="fas fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="categories.html">
+                <i class="fas fa-tags"></i>
+                Categories
+            </a>
+        </li>
+
+        <li>
+            <a href="sales.html">
+                <i class="fas fa-chart-line"></i>
+                Sales
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fas fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fas fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- SETTINGS SECTION -->
+
+<section class="settings-panel">
+
+    <!-- HEADER -->
+    <div class="settings-header">
+
+        <h3>Account Settings</h3>
+
+        <p>Manage your profile, security, and preferences</p>
+
+    </div>
+
+    <!-- SETTINGS GRID -->
+    <div class="settings-grid">
+
+        <!-- PROFILE SETTINGS -->
+        <div class="settings-card">
+
+            <h4><i class="fas fa-user"></i> Profile Information</h4>
+
+            <div class="settings-form">
+
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+                <input type="text" placeholder="Phone Number">
+                <input type="text" placeholder="City">
+
+                <button>Update Profile</button>
+
+            </div>
+
+        </div>
+
+        <!-- PASSWORD SETTINGS -->
+        <div class="settings-card">
+
+            <h4><i class="fas fa-lock"></i> Change Password</h4>
+
+            <div class="settings-form">
+
+                <input type="password" placeholder="Current Password">
+                <input type="password" placeholder="New Password">
+                <input type="password" placeholder="Confirm Password">
+
+                <button>Update Password</button>
+
+            </div>
+
+        </div>
+
+        <!-- NOTIFICATIONS -->
+        <div class="settings-card">
+
+            <h4><i class="fas fa-bell"></i> Notifications</h4>
+
+            <label>
+                <input type="checkbox" checked>
+                Email Notifications
+            </label>
+
+            <label>
+                <input type="checkbox">
+                SMS Alerts
+            </label>
+
+            <label>
+                <input type="checkbox" checked>
+                Order Updates
+            </label>
+
+            <button>Save Preferences</button>
+
+        </div>
+
+        <!-- SECURITY -->
+        <div class="settings-card">
+
+            <h4><i class="fas fa-shield-alt"></i> Security</h4>
+
+            <p>Enable extra security for your account</p>
+
+            <label>
+                <input type="checkbox" checked>
+                Two-Factor Authentication
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Login Alerts
+            </label>
+
+            <button>Save Security</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

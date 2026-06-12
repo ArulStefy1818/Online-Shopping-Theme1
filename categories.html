@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <a href="admin.html">
+                <i class="fas fa-gauge"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="product.html">
+                <i class="fas fa-box"></i>
+                Products
+            </a>
+        </li>
+
+        <li>
+            <a href="orders.html">
+                <i class="fas fa-cart-shopping"></i>
+                Orders
+            </a>
+        </li>
+
+        <li>
+            <a href="customer.html">
+                <i class="fas fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="categories.html">
+                <i class="fas fa-tags"></i>
+                Categories
+            </a>
+        </li>
+
+        <li>
+            <a href="sales.html">
+                <i class="fas fa-chart-line"></i>
+                Sales
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fas fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fas fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fas fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- CATEGORIES MANAGEMENT SECTION -->
+
+<section class="category-panel">
+
+    <!-- HEADER -->
+
+    <div class="category-header">
+
+        <h3>Category Management</h3>
+
+        <div class="category-actions">
+
+            <a href="404.html" class="add-category-btn">
+                <i class="fas fa-plus"></i>
+                Add Category
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- CATEGORY GRID -->
+
+    <div class="category-grid">
+
+        <!-- CATEGORY CARD 1 -->
+        <div class="category-card">
+            <i class="fas fa-mobile-screen"></i>
+            <h4>Mobiles</h4>
+            <p>12 Products</p>
+        </div>
+
+        <!-- CATEGORY CARD 2 -->
+        <div class="category-card">
+            <i class="fas fa-laptop"></i>
+            <h4>Electronics</h4>
+            <p>18 Products</p>
+        </div>
+
+        <!-- CATEGORY CARD 3 -->
+        <div class="category-card">
+            <i class="fas fa-shirt"></i>
+            <h4>Fashion</h4>
+            <p>25 Products</p>
+        </div>
+
+        <!-- CATEGORY CARD 4 -->
+        <div class="category-card">
+            <i class="fas fa-couch"></i>
+            <h4>Furniture</h4>
+            <p>10 Products</p>
+        </div>
+
+        <!-- CATEGORY CARD 5 -->
+        <div class="category-card">
+            <i class="fas fa-tv"></i>
+            <h4>TV & Appliances</h4>
+            <p>8 Products</p>
+        </div>
+
+        <!-- CATEGORY CARD 6 -->
+        <div class="category-card">
+            <i class="fas fa-shoe-prints"></i>
+            <h4>Footwear</h4>
+            <p>14 Products</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

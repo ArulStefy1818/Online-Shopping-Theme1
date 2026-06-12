@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopMart - Online Shopping</title>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+<body>
+
+<header>
+
+<div class="left">
+
+    <div class="menu-btn">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <a href="index.html" class="logo">
+         <img src="Stackly-logo-Blue.webp" alt="stackly">
+    </a>
+
+</div>
+
+<nav class="navbar">
+
+    <a href="index.html">Home</a>
+    <a href="mobiles.html">Mobiles</a>
+    <a href="fashion.html">Fashion</a>
+    <a href="electronics.html">Electronics</a>
+    <a href="furniture.html">Furniture</a>
+
+    <div class="nav-dropdown">
+
+        <a href="#" class="drop-btn">
+            Pages <i class="fas fa-chevron-down"></i>
+        </a>
+
+        <div class="dropdown-menu">
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Blogs</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+</nav>
+
+<div class="search-box">
+    <input type="text" placeholder="Search for products, brands and more">
+    <button>
+        <i class="fas fa-search"></i>
+    </button>
+</div>
+
+<div class="right">
+
+    <a href="login.html">
+        <i class="fas fa-user"></i>
+        Login
+    </a>
+
+    <a href="cart.html" class="cart-icon">
+        <i class="fas fa-cart-shopping"></i>
+        <span id="cart-count">0</span>
+    </a>
+
+</div>
+
+</header>
+
+<nav class="mobile-menu">
+
+    <div class="mobile-header">
+
+        <h3>Menu</h3>
+
+        <div class="close-btn">
+            <i class="fas fa-times"></i>
+        </div>
+
+    </div>
+
+    <a href="index.html">Home</a>
+    <a href="mobiles.html">Mobiles</a>
+    <a href="fashion.html">Fashion</a>
+    <a href="electronics.html">Electronics</a>
+    <a href="furniture.html">Furniture</a>
+
+    <div class="dropdown">
+
+        <button class="dropdown-btn">
+            Pages <i class="fas fa-chevron-down"></i>
+        </button>
+
+        <div class="dropdown-content">
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Blogs</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+</nav>
+
+<section class="electronics-page-heading">
+
+    <div class="electronics-heading-content" data-aos="fade-up">
+
+        <h1>Latest Electronics</h1>
+
+        <p>
+            Explore cutting-edge gadgets, smart devices, home appliances,
+            and top-brand electronics at unbeatable prices.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="electronics-section">
+
+    <div class="section-title">
+        <h2>Latest Electronics</h2>
+    </div>
+
+    <div class="electronics-container">
+
+        <!-- Product 1 -->
+        <div class="electronics-card"
+     data-aos="zoom-in">
+
+            <span class="tag">Popular</span>
+
+            <img src="Hp laptop.webp" alt="Laptop">
+
+            <h3>HP Pavilion Laptop</h3>
+
+            <p class="offer">20% OFF</p>
+
+            <div class="price">
+                <span class="new-price">₹54,999</span>
+                <span class="old-price">₹68,999</span>
+            </div>
+
+            <button onclick="addToCart('HP Pavilion Laptop',54999,'Hp laptop.webp')">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Product 2 -->
+        <div class="electronics-card"
+     data-aos="zoom-in">
+
+            <span class="tag">Best Seller</span>
+
+            <img src="smarttv.webp" alt="Smart TV">
+
+            <h3>Samsung 55'' Smart TV</h3>
+
+            <p class="offer">15% OFF</p>
+
+            <div class="price">
+                <span class="new-price">₹42,999</span>
+                <span class="old-price">₹50,999</span>
+            </div>
+
+            <button onclick="addToCart('Samsung Smart TV',42999,'smarttv.webp')">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Product 3 -->
+        <div class="electronics-card"
+     data-aos="zoom-in">
+
+            <span class="tag">Trending</span>
+
+            <img src="headphone.webp" alt="Headphones">
+
+            <h3>Wireless Headphones</h3>
+
+            <p class="offer">35% OFF</p>
+
+            <div class="price">
+                <span class="new-price">₹2,999</span>
+                <span class="old-price">₹4,599</span>
+            </div>
+
+            <button onclick="addToCart('Wireless Headphones',2999,'headphone.webp')">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Product 4 -->
+        <div class="electronics-card"
+     data-aos="zoom-in">
+
+            <span class="tag">Hot Deal</span>
+
+            <img src="smartwatch.webp" alt="Smart Watch">
+
+            <h3>Smart Watch Pro</h3>
+
+            <p class="offer">40% OFF</p>
+
+            <div class="price">
+                <span class="new-price">₹3,499</span>
+                <span class="old-price">₹5,999</span>
+            </div>
+
+            <button onclick="addToCart('Smart Watch Pro',3499,'smartwatch.webp')">
+                Add To Cart
+            </button>
+
+        </div>
+
+        <!-- Product 5 -->
+<div class="electronics-card" data-aos="zoom-in">
+    <span class="tag">New</span>
+
+    <img src="bluetooth-speaker.webp" alt="Bluetooth Speaker">
+
+    <h3>JBL Bluetooth Speaker</h3>
+
+    <p class="offer">25% OFF</p>
+
+    <div class="price">
+        <span class="new-price">₹4,499</span>
+        <span class="old-price">₹5,999</span>
+    </div>
+
+    <button onclick="addToCart('JBL Bluetooth Speaker',4499,'bluetooth-speaker.webp')">
+        Add To Cart
+    </button>
+</div>
+
+<!-- Product 6 -->
+<div class="electronics-card" data-aos="zoom-in">
+    <span class="tag">Trending</span>
+
+    <img src="gaming-mouse.webp" alt="Gaming Mouse">
+
+    <h3>RGB Gaming Mouse</h3>
+
+    <p class="offer">30% OFF</p>
+
+    <div class="price">
+        <span class="new-price">₹1,299</span>
+        <span class="old-price">₹1,899</span>
+    </div>
+
+    <button onclick="addToCart('RGB Gaming Mouse',1299,'gaming-mouse.webp')">
+        Add To Cart
+    </button>
+</div>
+
+<!-- Product 7 -->
+<div class="electronics-card" data-aos="zoom-in">
+    <span class="tag">Hot Deal</span>
+
+    <img src="keyboard.webp" alt="Keyboard">
+
+    <h3>Mechanical Keyboard</h3>
+
+    <p class="offer">35% OFF</p>
+
+    <div class="price">
+        <span class="new-price">₹2,799</span>
+        <span class="old-price">₹4,299</span>
+    </div>
+
+    <button onclick="addToCart('Mechanical Keyboard',2799,'keyboard.webp')">
+        Add To Cart
+    </button>
+</div>
+
+<!-- Product 8 -->
+<div class="electronics-card" data-aos="zoom-in">
+    <span class="tag">Best Seller</span>
+
+    <img src="dslr-camera.webp" alt="Camera">
+
+    <h3>Canon DSLR Camera</h3>
+
+    <p class="offer">18% OFF</p>
+
+    <div class="price">
+        <span class="new-price">₹39,999</span>
+        <span class="old-price">₹48,999</span>
+    </div>
+
+    <button onclick="addToCart('Canon DSLR Camera',39999,'dslr-camera.webp')">
+        Add To Cart
+    </button>
+</div>
+
+<!-- Product 9 -->
+<div class="electronics-card" data-aos="zoom-in">
+    <span class="tag">Popular</span>
+
+    <img src="powerbank.webp" alt="Power Bank">
+
+    <h3>Fast Charging Power Bank</h3>
+
+    <p class="offer">20% OFF</p>
+
+    <div class="price">
+        <span class="new-price">₹1,599</span>
+        <span class="old-price">₹1,999</span>
+    </div>
+
+    <button onclick="addToCart('Power Bank',1599,'powerbank.webp')">
+        Add To Cart
+    </button>
+</div>
+
+    </div>
+
+</section>
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo & About -->
+        <div class="footer-col">
+
+            <a href="index.html" class="footer-logo">
+                <img src="Stackly-logo-Blue.webp" alt="ShopMart Logo">
+            </a>
+
+            <p>
+                ShopMart is your trusted online shopping destination for
+                fashion, electronics, mobiles, furniture and lifestyle
+                products at unbeatable prices.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="404.html"><i class="fab fa-instagram"></i></a>
+
+                <a href="404.html"><i class="fab fa-x-twitter"></i></a>
+
+                <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+
+                <a href="404.html"><i class="fab fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="mobiles.html">Mobiles</a></li>
+
+                <li><a href="fashion.html">Fashion</a></li>
+
+                <li><a href="electronics.html">Electronics</a></li>
+
+                <li><a href="furniture.html">Furniture</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-col">
+
+            <h3>Customer Support</h3>
+
+            <ul>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li><a href="contact.html">Contact Us</a></li>
+
+                <li><a href="404.html">Shipping Policy</a></li>
+
+                <li><a href="404.html">Return Policy</a></li>
+
+                <li><a href="404.html">Privacy Policy</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col">
+
+            <h3>Newsletter</h3>
+
+            <p>
+                Subscribe to receive updates, offers and latest products.
+            </p>
+
+            <form class="newsletter">
+
+                <input type="email" placeholder="Enter Email">
+
+                <button type="submit">
+                    Subscribe
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Stackly shopping. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="index.js"></script>
+
+</body>
+</html>
